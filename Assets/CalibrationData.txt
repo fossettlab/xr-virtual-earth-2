@@ -1,0 +1,18 @@
+# Stereo RMS calibration error (Lower numbers are better)
+RMS: 27.8751
+# DSLR RMS calibration error (Lower numbers are better)
+DSLR RMS: 0.0823064
+# HoloLens RMS calibration error (Lower numbers are better)
+HoloLens RMS: 0.171871
+# Delta in meters of Hololens from Camera:
+Translation: 0.0032124, -0.0738708, 0.00379914
+# Row Major Matrix3x3 (This should be close to identity)
+Rotation: 0.999748, -0.0151061, 0.0165821, 0.0153248, 0.999796, -0.0131437, -0.0163802, 0.0133945, 0.999776
+# Field of View of DSLR:
+DSLR_fov: 65.4513, 39.3622
+# Field of View of HoloLens:
+Holo_fov: 47.3788, 27.6659
+# DSLR distortion coefficients:
+DSLR_distortion: -0.17565, 0.149882, 0.00424185, 0.00037422, -0.0991705
+# DSLR camera Matrix: fx, fy, cx, cy:
+DSLR_camera_Matrix: 1095.44, 1105.37, 693.49, 442.952

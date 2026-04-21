@@ -1,0 +1,80 @@
+Corrected Reflectance	Terra	MODIS	Corrected Reflectance (True Color)	MODIS_Terra_CorrectedReflectance_TrueColor	250m	500m, 250m [3]	jpeg	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	1-4-3	N/A
+Corrected Reflectance	Terra	MODIS	Corrected Reflectance (Bands 7-2-1)	MODIS_Terra_CorrectedReflectance_Bands721	250m	500m, 250m [3]	jpeg	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	7-2-1	N/A
+Corrected Reflectance	Terra	MODIS	Corrected Reflectance (Bands 3-6-7)	MODIS_Terra_CorrectedReflectance_Bands367	250m	500m, 250m [3]	jpeg	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	3-6-7	N/A
+Corrected Reflectance	Aqua	MODIS	Corrected Reflectance (True Color)	MODIS_Aqua_CorrectedReflectance_TrueColor	250m	500m, 250m [3]	jpeg	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	1-4-3	N/A
+Corrected Reflectance	Aqua	MODIS	Corrected Reflectance (Bands 7-2-1)	MODIS_Aqua_CorrectedReflectance_Bands721	250m	500m, 250m [3]	jpeg	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	7-2-1	N/A
+Corrected Reflectance	Suomi-NPP	VIIRS	Corrected Reflectance	VIIRS_SNPP_CorrectedReflectance_TrueColor	250m	750m, 375m	jpeg	Geographic, Web Mercator, Polar	2015/11/24	Present (NRT)	N/A
+Corrected Reflectance	Suomi-NPP	VIIRS	Corrected Reflectance (Bands M11-I2-I1)	VIIRS_SNPP_CorrectedReflectance_BandsM11-I2-I1	250m	750m, 375m	jpeg	Geographic, Polar, Web Mercator	2015/11/24	Present (NRT)	M11-I2-I1	N/A
+Corrected Reflectance	Suomi-NPP	VIIRS	Corrected Reflectance (Bands M3-I3-M11)	VIIRS_SNPP_CorrectedReflectance_BandsM3-I3-M11	250m	750m, 375m	jpeg	Geographic, Polar, Web Mercator	2015/11/24	Present (NRT)	M3-I3-M11	N/A
+Corrected Reflectance	Landsat	ETM+	TOA Reflectance (True Color, Alaska, Annual, V1.5)	Landsat_WELD_CorrectedReflectance_TrueColor_Alaska_Annual	31.25m	30m	jpeg	Geographic	2002/12	2011/12 (Annual)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	TOA Reflectance (True Color, Alaska, Monthly, V1.5)	Landsat_WELD_CorrectedReflectance_TrueColor_Alaska_Monthly	31.25m	30m	jpeg	Geographic	2002/12	2012/11 (Monthly)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	TOA Reflectance (True Color, Alaska, Seasonal, V1.5)	Landsat_WELD_CorrectedReflectance_TrueColor_Alaska_Seasonal	31.25m	30m	jpeg	Geographic	2002/12	2012/09 (Seasonal)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	TOA Reflectance (True Color, CONUS, Annual, V1.5)	Landsat_WELD_CorrectedReflectance_TrueColor_CONUS_Annual	31.25m	30m	jpeg	Geographic	2002/12	2011/12 (Annual)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	TOA Reflectance (True Color, CONUS, Monthly, V1.5)	Landsat_WELD_CorrectedReflectance_TrueColor_CONUS_Monthly	31.25m	30m	jpeg	Geographic	2002/12	2012/11 (Monthly)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	TOA Reflectance (True Color, CONUS, Seasonal, V1.5)	Landsat_WELD_CorrectedReflectance_TrueColor_CONUS_Seasonal	31.25m	30m	jpeg	Geographic	2002/12	2012/09 (Seasonal)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	Surface Reflectance (NBAR, True Color, Global, Annual, V3.0)	Landsat_WELD_CorrectedReflectance_TrueColor_Global_Annual	31.25m	30m	jpeg	Geographic	2008/12	2010/12 (Annual)	3-2-1	N/A
+Corrected Reflectance	Landsat	ETM+	Surface Reflectance (NBAR, True Color, Global, Monthly, V3.0)	Landsat_WELD_CorrectedReflectance_TrueColor_Global_Monthly	31.25m	30m	jpeg	Geographic	2008/12	2011/11 (Monthly)	3-2-1	N/A
+Surface Reflectance	Terra	MODIS	Land Surface Reflectance (True Color)	MODIS_Terra_SurfaceReflectance_Bands143	500m	500m	jpeg	Geographic, Web Mercator	2003/01/01	Present (NRT)	1-4-3	MOD09
+Surface Reflectance	Terra	MODIS	Land Surface Reflectance (Bands 7-2-1)	MODIS_Terra_SurfaceReflectance_Bands721	500m	500m	jpeg	Geographic, Web Mercator	2003/01/01	Present (NRT)	7-2-1	MOD09
+Surface Reflectance	Terra	MODIS	Land Surface Reflectance (Bands 1-2-1)	MODIS_Terra_SurfaceReflectance_Bands121	250m	250m	jpeg	Geographic, Web Mercator	2003/01/01	Present (NRT)	1-2-1	MOD09
+Surface Reflectance	Aqua	MODIS	Land Surface Reflectance (True Color)	MODIS_Aqua_SurfaceReflectance_Bands143	500m	500m	jpeg	Geographic, Web Mercator	2003/01/01	Present (NRT)	1-4-3	MYD09
+Surface Reflectance	Aqua	MODIS	Land Surface Reflectance (Bands 7-2-1)	MODIS_Aqua_SurfaceReflectance_Bands721	500m	500m	jpeg	Geographic, Web Mercator	2003/01/01	Present (NRT)	7-2-1	MYD09
+Surface Reflectance	Aqua	MODIS	Land Surface Reflectance (Bands 1-2-1)	MODIS_Aqua_SurfaceReflectance_Bands121	250m	250m	jpeg	Geographic, Web Mercator	2003/01/01	Present (NRT)	1-2-1	MYD09
+Radiance	Terra	MISR	Color Radiance (An, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_AN	250m	275m	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Aa, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_AA	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Ba, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_BA	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Ca, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_CA	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Da, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_DA	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Af, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_AF	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Bf, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_BF	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Cf, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_CF	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Df, RGB)	MISR_AM1_Ellipsoid_Radiance_RGB_DF	250m	275m, 1100m [a]	png	Geographic	2017-09-01	Present	R-G-B [b]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (An, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_AN	250m	275m,	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Aa, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_AA	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Ba, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_BA	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Ca, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_CA	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Da, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_DA	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Af, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_AF	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Bf, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_BF	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Cf, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_CF	1km	1100m	png	Geographic,	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Color Radiance (Df, NGB)	MISR_AM1_Ellipsoid_Radiance_NGB_DF	1km	1100m	png	Geographic	2017-09-01	Present	NIR-G-B [b, c]	MI1B2E
+Radiance	Terra	MISR	Radiance Average (Monthly, Natural Color)	MISR_Radiance_Average_Natural_Color_Monthly	2km	0.5 degrees	png	Geographic, Web Mercator	2000/02/01	Present (Monthly)	MIL3MRD
+Radiance	Terra	MISR	Radiance Average (Monthly, Infrared Color)	MISR_Radiance_Average_Infrared_Color_Monthly	2km	0.5 degrees	png	Geographic, Web Mercator	2000/02/01	Present (Monthly)	MIL3MRD
+Earth at Night	Suomi-NPP	VIIRS	Earth at Night  2012 [5]	VIIRS_CityLights_2012	500m	750m	jpeg	Geographic, Web Mercator	,2012/01/01	N/A
+Earth at Night	Suomi-NPP	VIIRS	Nighttime Imagery (Day/Night Band, Enhan. Near Const. Contrast)	VIIRS_SNPP_DayNightBand_ENCC	500m	750m	png	Geographic, Web Mercator	2016/11/30	Present	
+Earth at Night	Suomi-NPP	VIIRS	Black Marble	VIIRS_Black_Marble	500m	750m	png	Geographic	2012/01/01, 2016/01/01	
+Earth at Night	Suomi-NPP	VIIRS	Black Marble - Nighttime lights only	VIIRS_Night_Lights	500m	750m	png	Geographic	2012/01/01, 2016/01/01	
+Ice Velocity	ALOS, RADARSAT-1, TSX	PALSAR, SAR	Ice Velocity (Greenland)	MEaSUREs_Ice_Velocity_Greenland	500m	500m	png	Arctic	2000/09/03, 2005/12/13, 2006/12/18, 2007/11/01, 2008/12/01	
+Ice Velocity	ALOS, ENVISAT, ERS-1, ERS-2, RADARSAT-1, RADARSAT-2	PALSAR, ASAR, SAR	Ice Velocity (Antarctica)	MEaSUREs_Ice_Velocity_Antarctica	500m	500m	png	Antarctic	,1996/01/01	
+Ice Surface Temp.	Terra	MODIS	Ice Surface Temperature (Day)	MODIS_Terra_Ice_Surface_Temp_Day	1km	1km	png	Geographic, Web Mercator, Polar	2003/01/01	Present - 28 days	
+Ice Surface Temp.	Terra	MODIS	Ice Surface Temperature (Night)	MODIS_Terra_Ice_Surface_Temp_Night	1km	1km	png	Geographic, Web Mercator, Polar	2003/01/01	Present	
+Ice Surface Temp.	Aqua	MODIS	Ice Surface Temperature (Day)	MODIS_Aqua_Ice_Surface_Temp_Day	1km	1km	png	Geographic, Web Mercator, Polar	2003/01/01	Present	
+Ice Surface Temp.	Aqua	MODIS	Ice Surface Temperature (Night)	MODIS_Aqua_Ice_Surface_Temp_Night	1km	1km	png	Geographic, Web Mercator, Polar	2003/01/01	Present	
+Snow Cover	Terra	MODIS	Snow Cover	MODIS_Terra_Snow_Cover	500m	500m	png	Geographic, Web Mercator, Polar	2012/05/08	2017-03-23	MOD10_L2 v5
+Snow Cover	Aqua	MODIS	Snow Cover	MODIS_Aqua_Snow_Cover	500m	500m	png	Geographic, Web Mercator, Polar	2012/05/08	2017-03-23	MYD10_L2 v5
+Snow Cover	Terra	MODIS	Snow Cover (Normalized Difference Snow Index)	MODIS_Terra_NDSI_Snow_Cover	500m	500m	png	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	MOD10_L2 v6	
+Snow Cover	Aqua	MODIS	Snow Cover (Normalized Difference Snow Index)	MODIS_Aqua_NDSI_Snow_Cover	500m	500m	png	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	MYD10_L2 v6
+Snow Mass	SMAP	Model Value-Added	Snow Mass (L4, 12z-3z Average)	SMAP_L4_Snow_Mass	2km	9km	png	Geographic, Web Mercator	2015/03/31	Present (7 days)
+Snow Water Equivalent	GCOM-W1	AMSR2	Snow Water Equivalent	AMSR2_Snow_Water_Equivalent	2km	5km	png	Geographic, Web Mercator	2015/07/30	Present (NRT)	A2_DySno_NRT v0
+Freeze/Thaw	Aqua	AMSR-E	Daily Landscape Freeze/Thaw (AMSR-E)	MEaSUREs_Daily_Landscape_Freeze_Thaw_AMSRE	2km	25km	png	Geographic, Web Mercator	2002/06/09	2011/09/27	
+Freeze/Thaw	DMSP	SSM/I	Daily Landscape Freeze/Thaw (SSM/I)	MEaSUREs_Daily_Landscape_Freeze_Thaw_SSMI	2km	25km	png	Geographic, Web Mercator	1979/01/01	2010/12/31	
+Freeze/Thaw	SMAP	Radar	Freeze Thaw (L3, Active, Radar, SMAP)	SMAP_L3_Active_AM_Freeze_Thaw	1km	3km	png	 Polar	 2015/04/13	2015/07/07	
+Freeze/Thaw	SMAP	Radar	Freeze Thaw (L3, Active, Radar, SMAP)	SMAP_L3_Active_AM_Freeze_Thaw	1km	3km	png	 Polar	 2015/04/13	2015/07/07	
+Freeze/Thaw	SMAP	Radiometer	Freeze/Thaw 36 km (L3, Passive, Day)	SMAP_L3_Passive_Day_Freeze_Thaw	1km	36km	png	Polar	2015/04/13	Present	
+Freeze/Thaw	SMAP	Radiometer	Freeze/Thaw 36 km (L3, Passive, Night)	SMAP_L3_Passive_Night_Freeze_Thaw	1km	36km	png	Polar	 2015/04/13	Present	
+Freeze/Thaw	SMAP	Radiometer	Freeze/Thaw 9 km (L3, Passive, Day)	SMAP_L3_Passive_Enhanced_Day_Freeze_Thaw	1km	9km	png	Polar	 2015/04/13	Present	
+Freeze/Thaw	SMAP	Radiometer	Freeze/Thaw 9 km (L3, Passive, Night)	SMAP_L3_Passive_Enhanced_Night_Freeze_Thaw	1km	9km	png	Polar	2015/04/13	Present 	
+Frozen Area	SMAP	Model Value-Added	Percent Frozen Area (L4, 9km Grid Cell Coverage)	SMAP_L4_Frozen_Area	8km	 9km	png	Geographic, Web Mercator	2015/04/13	Present - 28 days	
+Sea Ice	Terra	MODIS	Sea Ice	MODIS_Terra_Sea_Ice	1km	1km	png	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	MOD29 v5
+Sea Ice	Aqua	MODIS	Sea Ice	MODIS_Aqua_Sea_Ice	1km	1km	png	Geographic, Web Mercator, Polar	2003/01/01	Present (NRT)	MYD29 v5
+Sea Ice	Aqua	AMSR-E	Sea Ice Concentration 12 km	AMSRE_Sea_Ice_Concentration_12km	2km	12.5km	png	Geographic, Web Mercator, Polar	2002/06/01	2011/10/04	AE_L2A
+Sea Ice	Aqua	AMSR-E	Sea Ice Concentration 25 km	AMSR2_Sea_Ice_Concentration_25km	2km	25km	png	Geographic, Web Mercator, Polar	2002/06/01	2011/10/04	AE_L2A
+Sea Ice	GCOM-W1	AMSR2	Sea Ice Concentration 12 km	AMSR2_Sea_Ice_Concentration_12km	2km	12.5km	png	Geographic, Web Mercator, Polar	2016/01/13	Present (NRT)	A2_SI12_NRT
+Sea Ice	GCOM-W1	AMSR2	Sea Ice Concentration 25 km	AMSRE_Sea_Ice_Concentration_25km	2km	25km	png	Geographic, Web Mercator, Polar	2016/01/13	Present (NRT)	A2_SI25_NRT
+Sea Ice	Aqua	AMSR-E	Brightness Temperature for Sea Ice 89H Ghz	AMSRE_Sea_Ice_Brightness_Temp_89H	2km	6.25km	png	Geographic, Web Mercator, Polar	2002/06/01	2011/10/04	
+Sea Ice	Aqua	AMSR-E	Brightness Temperature for Sea Ice 89V Ghz	AMSRE_Sea_Ice_Brightness_Temp_89V	2km	6.25km	png	Geographic, Web Mercator, Polar	2002/06/01	2011/10/04	
+Sea Ice	GCOM-W1	AMSR2	Brightness Temperature for Sea Ice 89H Ghz	AMSR2_Sea_Ice_Brightness_Temp_6km_89H	2km	6.25km	png	Geographic, Web Mercator, Polar	2016/01/13	Present (NRT)	A2_SI6_NRT
+Sea Ice	GCOM-W1	AMSR2	Brightness Temperature for Sea Ice 89V Ghz	AMSR2_Sea_Ice_Brightness_Temp_6km_89V	2km	6.25km	png	Geographic, Web Mercator, Polar	2016/01/13	Present (NRT)	A2_SI6_NRT
+Sea Ice	NIMBUS-7, DMSP 5D-2 F8, DMSP 5D-2 F11, DMSP 5D-2 F13, DMSP 5D-3 F17, DMSP 5D-3 F17, DMSP 5D-3 F18	SSMR, SSMI, SSMIS	Sea Ice Concentration	SSMIS_Sea_Ice_Concentration	1km	25km	png	Polar	1978/10/26	Present (NRT) (Daily)	
+Sea Ice	DMSP 5D-2 F13, DMSP 5D-3 F17, Terra	SSMI, SSMIS, MODIS	Sea Ice and Snow Extent	MEaSUREs_Sea_Ice_Snow_Extent	1km	2km	png	Polar	1999/01/01	2012/12/31	
+Sea Ice	DMSP 5D-3 F17	SSMIS	Sea Ice Concentration and Snow Extent	SSMIS_Sea_Ice_Concentration_Snow_Extent	1km	1km	png	Polar	2009/08/17	Present	

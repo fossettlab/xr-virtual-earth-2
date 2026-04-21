@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3c49660c527baf040898795b371c5abe
+timeCreated: 1524840649
+licenseType: Free
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - holoPoint: {fileID: 1047056890724258, guid: cd529745ac3dd3d41bdd181b3df3e33d,
+      type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
